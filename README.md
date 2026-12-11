@@ -10,7 +10,7 @@ Assignment 4 · *Software Design Patterns* · Astana IT University
 ![pattern](https://img.shields.io/badge/pattern-Facade-8A2BE2?style=for-the-badge)
 ![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
 
-![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A4-Facade?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A4-Facade?style=flat-square)
+![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/facade-pattern-order-processing?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/facade-pattern-order-processing?style=flat-square)
 
 [Run](#run) •
 [Design](#design) •
