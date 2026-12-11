@@ -122,10 +122,8 @@ constructors, generated record accessors, and nested helper types are omitted
 for readability. The legend explains the arrows, visibility symbols, and static
 method notation.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
