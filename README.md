@@ -1,4 +1,27 @@
-# Assignment 4 — Facade Pattern
+<div align="center">
+
+# 🛒 Facade Pattern — Online Order Processing
+
+**One OrderFacade hides inventory, payment, shipping and notification subsystems.**
+
+Assignment 4 · *Software Design Patterns* · Astana IT University
+
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![pattern](https://img.shields.io/badge/pattern-Facade-8A2BE2?style=for-the-badge)
+![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
+
+![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A4-Facade?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A4-Facade?style=flat-square)
+
+[Run](#run) •
+[Design](#design) •
+[Demo](#demo) •
+[Tests](#tests) •
+[Structure](#structure) •
+[Report and UML](#report-and-uml)
+
+</div>
+
+---
 
 A Java 17 implementation of Option B: Online Order Processing. The project uses
 only the Java standard library.
@@ -98,3 +121,11 @@ methods, and relationships. Members use regular text. Types, parameters,
 constructors, generated record accessors, and nested helper types are omitted
 for readability. The legend explains the arrows, visibility symbols, and static
 method notation.
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
